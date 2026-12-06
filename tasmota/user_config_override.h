@@ -86,6 +86,12 @@ Examples :
 
 // !!! Remember that your changes GOES AT THE BOTTOM OF THIS FILE right before the last #endif !!!
 */
+#ifndef USE_AHT2x
+#define USE_AHT2x
+#endif
+
+#undef MY_LANGUAGE
+#define MY_LANGUAGE ru_RU
 
 
 
